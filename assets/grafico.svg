@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400">
+<rect width="720" height="400" rx="24" fill="#150826"/>
+<text x="36" y="52" font-family="sans-serif" font-size="24" font-weight="700" fill="#f3eaff">ARA 204 · Conversas Difíceis</text>
+<text x="36" y="80" font-family="sans-serif" font-size="14" fill="#b79ce0">Tensão estimada ao longo do roteiro da demo</text>
+<polyline points="90,245 198,192 306,183 414,219 522,236 630,263" fill="none" stroke="#c084fc" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="90" cy="245" r="9" fill="#a855f7" stroke="#f3eaff" stroke-width="2"/>
+<text x="90" y="227" font-family="sans-serif" font-size="15" font-weight="700" fill="#e9d5ff" text-anchor="middle">25</text>
+<text x="90" y="340" font-family="sans-serif" font-size="13" fill="#b79ce0" text-anchor="middle">Abertura</text>
+<circle cx="198" cy="192" r="9" fill="#a855f7" stroke="#f3eaff" stroke-width="2"/>
+<text x="198" y="174" font-family="sans-serif" font-size="15" font-weight="700" fill="#e9d5ff" text-anchor="middle">49</text>
+<text x="198" y="340" font-family="sans-serif" font-size="13" fill="#b79ce0" text-anchor="middle">Fato</text>
+<circle cx="306" cy="183" r="9" fill="#a855f7" stroke="#f3eaff" stroke-width="2"/>
+<text x="306" y="165" font-family="sans-serif" font-size="15" font-weight="700" fill="#e9d5ff" text-anchor="middle">53</text>
+<text x="306" y="340" font-family="sans-serif" font-size="13" fill="#b79ce0" text-anchor="middle">Impacto</text>
+<circle cx="414" cy="219" r="9" fill="#a855f7" stroke="#f3eaff" stroke-width="2"/>
+<text x="414" y="201" font-family="sans-serif" font-size="15" font-weight="700" fill="#e9d5ff" text-anchor="middle">37</text>
+<text x="414" y="340" font-family="sans-serif" font-size="13" fill="#b79ce0" text-anchor="middle">Escuta</text>
+<circle cx="522" cy="236" r="9" fill="#a855f7" stroke="#f3eaff" stroke-width="2"/>
+<text x="522" y="218" font-family="sans-serif" font-size="15" font-weight="700" fill="#e9d5ff" text-anchor="middle">29</text>
+<text x="522" y="340" font-family="sans-serif" font-size="13" fill="#b79ce0" text-anchor="middle">Pedido</text>
+<circle cx="630" cy="263" r="9" fill="#a855f7" stroke="#f3eaff" stroke-width="2"/>
+<text x="630" y="245" font-family="sans-serif" font-size="15" font-weight="700" fill="#e9d5ff" text-anchor="middle">17</text>
+<text x="630" y="340" font-family="sans-serif" font-size="13" fill="#b79ce0" text-anchor="middle">Acordo</text>
+<text x="36" y="378" font-family="sans-serif" font-size="13" fill="#b79ce0">Tensão geral: 43/100 (moderada) · gerado pelo próprio ara204 (comando grafico)</text>
+</svg>
